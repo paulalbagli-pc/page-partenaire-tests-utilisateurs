@@ -14,7 +14,7 @@ const Button = ({ variant = "primary", size, children, onClick, disabled, type =
 /* ---------- Header ---------- */
 const Header = ({ onLogo, avatar }) => (
   <header className="pc-header">
-    <img className="pc-header__logo" src="../assets/logo-pc-pro.svg" alt="pass Culture Pro"
+    <img className="pc-header__logo" src="assets/logo-pc-pro.svg" alt="pass Culture Pro"
       style={{ cursor: "pointer" }} onClick={() => (onLogo ? onLogo() : (window.__pcHome && window.__pcHome()))} />
     <div className="pc-header__actions">
       <Button variant="neutral" size="sm"><Icon name="external" size={18} /> Centre d'aide</Button>
