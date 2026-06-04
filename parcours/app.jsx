@@ -31,7 +31,7 @@ function App() {
   });
 
   useAppEffect(() => { localStorage.setItem("pcpro_route2", route); window.scrollTo(0, 0); }, [route]);
-  useAppEffect(() => { localStorage.setItem("pcpro_carousel", String(cIndex)); }, [cIndex]);
+  useAppEffect(() => { localStorage.setItem("pcpro_carousel", String(cIndex)); window.scrollTo(0, 0); }, [cIndex]);
   useAppEffect(() => { localStorage.setItem("pcpro_data2", JSON.stringify(data)); }, [data]);
 
   const set = (patch) => setData((d) => ({ ...d, ...patch }));
