@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/parcours/Parcours inscription pass Culture.html" },
+    { "source": "/(.*)", "destination": "/$1" }
+  ]
+}
