@@ -352,14 +352,14 @@ function ValidationScreen({ state, onBack, onValidate, goto }) {
 // Cartes affichées selon le(s) public(s) cible(s) choisi(s) dans le parcours.
 const ONB_CARDS = {
   jeunes: {
-    img: "../assets/onboarding-jeunes.png",
+    img: "assets/onboarding-jeunes.png",
     alt: "Sur l'application mobile à destination des jeunes",
     title: "Créez votre première offre pour la rendre visible aux jeunes",
     body: <>Vos offres seront visibles par <span className="pc-onb__hl">+ de 4 millions de jeunes</span> inscrits sur l'application mobile pass Culture.</>,
     cta: "Créer une offre",
   },
   scolaires: {
-    img: "../assets/onboarding-adage.png",
+    img: "assets/onboarding-adage.png",
     alt: "Sur ADAGE à destination des enseignants",
     title: "Sur ADAGE à destination des enseignants",
     body: <>Vos offres seront visibles <span className="pc-onb__hl">par tous les enseignants</span> des collèges et lycées publics et privés sous contrat.</>,
