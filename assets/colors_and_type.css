@@ -1,0 +1,262 @@
+/* ============================================================================
+   pass Culture Pro — Design Tokens
+   Source of truth: pass-culture/design-system (style-dictionary tokens)
+   Brand: PRO · Theme: Light
+   All values transcribed from src/tokens/** in the design-system repo.
+   ============================================================================ */
+
+/* ---- Font face -----------------------------------------------------------
+   The product ships Montserrat (Medium 500 / SemiBold 600 / Bold 700).
+   We load the variable font shipped with the repo and map weights below. */
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/Montserrat-VariableFont_wght.ttf") format("truetype-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ====================================================================
+     PRIMITIVE COLORS
+     ==================================================================== */
+  --color-grey-0:   #ffffff;
+  --color-grey-100: #f1f1f4;
+  --color-grey-200: #cbcdd2;
+  --color-grey-300: #90949d;
+  --color-grey-400: #696a6f;
+  --color-grey-500: #35363a;
+  --color-grey-600: #161617;
+
+  --color-pink-200: #ffe0ea;
+  --color-pink-300: #ffa5c0;
+  --color-pink-400: #f2497c;
+  --color-pink-500: #eb0055;
+  --color-pink-600: #cb0659;
+
+  --color-purple-200: #f3edff;
+  --color-purple-300: #c1a3ff;
+  --color-purple-400: #6123df; /* PRO brand primary */
+  --color-purple-500: #320096; /* PRO brand secondary / primary hover */
+  --color-purple-600: #25026c;
+
+  --color-green-200: #b9ecd0;
+  --color-green-300: #91e1b5;
+  --color-green-400: #2cbe6e;
+  --color-green-500: #15884f;
+  --color-green-600: #09532d;
+
+  --color-red-200: #fce1e6;
+  --color-red-300: #f8b2c0;
+  --color-red-400: #f83552;
+  --color-red-500: #a20121;
+  --color-red-600: #700118;
+
+  --color-yellow-200: #fbebb2;
+  --color-yellow-300: #f9df81;
+  --color-yellow-400: #f9cf39;
+  --color-yellow-500: #e1a605;
+  --color-yellow-600: #664900;
+
+  --color-blue-300: #dcf3f8;
+  --color-blue-400: #9be3f3;
+  --color-blue-500: #20c5e9;
+  --color-blue-600: #14a0be;
+
+  --color-orange-300: #ffeae2;
+  --color-orange-400: #ffa079;
+  --color-orange-500: #f8733d;
+  --color-orange-600: #d63d00;
+
+  --color-mintgreen-300: #dbffea;
+  --color-mintgreen-400: #94f0d6;
+  --color-mintgreen-500: #27dca8;
+  --color-mintgreen-600: #0e8474;
+
+  --color-opacity-grey-0:   #23232300;
+  --color-opacity-grey-200: #2323231f;
+  --color-opacity-grey-300: #23232329;
+  --color-opacity-grey-500: #2323237a;
+  --color-opacity-grey-700: #232323b8;
+
+  --color-opacity-white-0:   #ffffff00;
+  --color-opacity-white-200: #ffffff1f;
+  --color-opacity-white-300: #ffffff29;
+  --color-opacity-white-500: #ffffff7a;
+  --color-opacity-white-700: #ffffffb8;
+
+  /* ====================================================================
+     SEMANTIC COLORS  (resolved for PRO · Light)
+     ==================================================================== */
+  /* — text — */
+  --color-text-default:            var(--color-grey-600);
+  --color-text-subtle:             var(--color-grey-400);
+  --color-text-disabled:           var(--color-grey-400);
+  --color-text-inverted:           var(--color-grey-0);
+  --color-text-error:              var(--color-red-500);
+  --color-text-warning:            var(--color-yellow-600);
+  --color-text-success:            var(--color-green-500);
+  --color-text-danger:             var(--color-red-500);
+  --color-text-danger-hover:       var(--color-red-600);
+  --color-text-brand-primary:      var(--color-purple-400);
+  --color-text-brand-primary-hover:var(--color-purple-500);
+  --color-text-brand-secondary:    var(--color-purple-500);
+  --color-text-brand-secondary-hover:var(--color-purple-600);
+
+  /* — border — */
+  --color-border-default:          var(--color-grey-300);
+  --color-border-subtle:           var(--color-grey-200);
+  --color-border-disabled:         var(--color-grey-200);
+  --color-border-error:            var(--color-red-500);
+  --color-border-success:          var(--color-green-500);
+  --color-border-selected:         var(--color-grey-600);
+  --color-border-focused:          var(--color-grey-600);
+  --color-border-brand-primary:    var(--color-purple-400);
+  --color-border-brand-primary-hover:var(--color-purple-500);
+  --color-border-inverted:         var(--color-grey-0);
+  --color-border-danger:           var(--color-red-500);
+
+  /* — outline (focus ring) — */
+  --color-outline-default:         var(--color-grey-600);
+  --color-outline-error:           var(--color-red-500);
+  --color-outline-inverted:        var(--color-grey-0);
+
+  /* — background — */
+  --color-bg-default:              var(--color-grey-0);
+  --color-bg-subtle:               var(--color-grey-100);
+  --color-bg-disabled:             var(--color-grey-100);
+  --color-bg-hover:                var(--color-grey-100);
+  --color-bg-error:                var(--color-red-200);
+  --color-bg-success:              var(--color-green-200);
+  --color-bg-warning:              var(--color-yellow-200);
+  --color-bg-info:                 var(--color-purple-200);
+  --color-bg-brand-primary:        var(--color-purple-400);
+  --color-bg-brand-primary-hover:  var(--color-purple-500);
+  --color-bg-brand-primary-selected:var(--color-purple-200);
+  --color-bg-brand-secondary:      var(--color-purple-500);
+  --color-bg-inverted:             var(--color-grey-600);
+  --color-bg-overlay:              var(--color-opacity-grey-300);
+
+  /* decorative surfaces */
+  --color-bg-decorative-01: var(--color-orange-300);
+  --color-bg-decorative-02: var(--color-blue-300);
+  --color-bg-decorative-03: var(--color-mintgreen-400);
+  --color-bg-decorative-04: var(--color-purple-300);
+  --color-bg-decorative-05: var(--color-pink-300);
+  --color-bg-headline:      var(--color-purple-200);
+
+  /* — icon — */
+  --color-icon-default:            var(--color-grey-600);
+  --color-icon-subtle:             var(--color-grey-400);
+  --color-icon-disabled:           var(--color-grey-400);
+  --color-icon-info:               var(--color-purple-500);
+  --color-icon-error:              var(--color-red-500);
+  --color-icon-success:            var(--color-green-500);
+  --color-icon-warning:            var(--color-yellow-500);
+  --color-icon-inverted:           var(--color-grey-0);
+  --color-icon-brand-primary:      var(--color-purple-400);
+  --color-icon-brand-primary-hover:var(--color-purple-500);
+
+  /* — separators — */
+  --separator-default: var(--color-grey-300);
+  --separator-subtle:  var(--color-grey-200);
+
+  /* ====================================================================
+     TYPOGRAPHY
+     ==================================================================== */
+  --font-family-base: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --font-weight-medium:   500;  /* body */
+  --font-weight-semibold: 600;  /* accent / button / link */
+  --font-weight-bold:     700;  /* titles */
+
+  /* font sizes (px) */
+  --font-size-xs:   12px;
+  --font-size-s:    14px;
+  --font-size-m:    16px;
+  --font-size-l:    17px;
+  --font-size-xl:   19px;
+  --font-size-xxl:  21px;
+  --font-size-xxxl: 28px;
+
+  /* line heights (px) */
+  --line-height-xs:   19.2px;
+  --line-height-s:    22.4px;
+  --line-height-m:    25.6px;
+  --line-height-l:    27.2px;
+  --line-height-xl:   30.4px;
+  --line-height-xxl:  33.6px;
+  --line-height-xxxl: 44.8px;
+  --line-height-button:  22px;
+  --line-height-button-s:14px;
+
+  /* ====================================================================
+     SPACING  (4-pt base scale)
+     ==================================================================== */
+  --size-100: 2px;
+  --size-200: 4px;
+  --size-300: 8px;
+  --size-400: 12px;
+  --size-500: 16px;
+  --size-600: 24px;
+  --size-700: 32px;
+  --size-800: 40px;
+  --size-900: 48px;
+  --size-1000: 56px;
+  --size-1100: 64px;
+  --size-1200: 72px;
+
+  --spacing-xxs:  2px;
+  --spacing-xs:   4px;
+  --spacing-s:    8px;
+  --spacing-m:    12px;
+  --spacing-l:    16px;
+  --spacing-xl:   24px;
+  --spacing-xxl:  32px;
+  --spacing-xxxl: 40px;
+  --spacing-xxxxl:48px;
+
+  /* ====================================================================
+     RADII
+     ==================================================================== */
+  --radius-s:   4px;
+  --radius-m:   8px;
+  --radius-l:   16px;
+  --radius-xl:  24px;
+  --radius-xxl: 32px;
+  --radius-pill: 999px;
+
+  /* ====================================================================
+     ICON / IMAGE / ILLUSTRATION SIZES
+     ==================================================================== */
+  --icon-s: 16px;
+  --icon-m: 24px;
+  --icon-l: 32px;
+  --image-s: 56px;
+  --image-m: 72px;
+  --illustration-xs: 72px;
+  --illustration-m: 200px;
+  --illustration-xl: 320px;
+}
+
+/* ============================================================================
+   SEMANTIC TYPE CLASSES
+   Mirrors the typography.* semantic tokens. Apply directly to elements.
+   ============================================================================ */
+.pc-title1 { font-family: var(--font-family-base); font-weight: var(--font-weight-bold); font-size: var(--font-size-xxxl); line-height: var(--line-height-xxxl); color: var(--color-text-default); }
+.pc-title2 { font-family: var(--font-family-base); font-weight: var(--font-weight-bold); font-size: var(--font-size-xxl);  line-height: var(--line-height-xxl);  color: var(--color-text-default); }
+.pc-title3 { font-family: var(--font-family-base); font-weight: var(--font-weight-bold); font-size: var(--font-size-xl);   line-height: var(--line-height-xl);   color: var(--color-text-default); }
+.pc-title4 { font-family: var(--font-family-base); font-weight: var(--font-weight-bold); font-size: var(--font-size-l);    line-height: var(--line-height-l);    color: var(--color-text-default); }
+
+.pc-body         { font-family: var(--font-family-base); font-weight: var(--font-weight-medium);   font-size: var(--font-size-m);  line-height: var(--line-height-m); }
+.pc-body-s       { font-family: var(--font-family-base); font-weight: var(--font-weight-medium);   font-size: var(--font-size-s);  line-height: var(--line-height-s); }
+.pc-body-xs      { font-family: var(--font-family-base); font-weight: var(--font-weight-medium);   font-size: var(--font-size-xs); line-height: var(--line-height-xs); }
+.pc-body-accent  { font-family: var(--font-family-base); font-weight: var(--font-weight-semibold); font-size: var(--font-size-m);  line-height: var(--line-height-m); }
+.pc-body-accent-s{ font-family: var(--font-family-base); font-weight: var(--font-weight-semibold); font-size: var(--font-size-s);  line-height: var(--line-height-s); }
+.pc-body-accent-xs{font-family: var(--font-family-base); font-weight: var(--font-weight-semibold); font-size: var(--font-size-xs); line-height: var(--line-height-xs); }
+.pc-body-italic  { font-family: var(--font-family-base); font-weight: var(--font-weight-medium);   font-size: var(--font-size-m);  line-height: var(--line-height-m); font-style: italic; }
+
+.pc-button   { font-family: var(--font-family-base); font-weight: var(--font-weight-semibold); font-size: var(--font-size-m); line-height: var(--line-height-button); }
+.pc-button-s { font-family: var(--font-family-base); font-weight: var(--font-weight-semibold); font-size: var(--font-size-s); line-height: var(--line-height-button-s); }
+.pc-link     { font-family: var(--font-family-base); font-weight: var(--font-weight-semibold); font-size: var(--font-size-m); line-height: var(--line-height-m); color: var(--color-text-brand-primary); }
+.pc-link-s   { font-family: var(--font-family-base); font-weight: var(--font-weight-semibold); font-size: var(--font-size-s); line-height: var(--line-height-s); color: var(--color-text-brand-primary); }
